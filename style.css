@@ -1,0 +1,103 @@
+.background-color {
+    background-color: #142C8E;
+    height: 828px;
+    width: 100%;
+}
+
+.top-content {
+    padding-left: 357px;
+    padding-top: 172px;
+}
+
+.top-content h1 {
+    font-size: 100px;
+    line-height: 98px;
+    font-weight: bold 600;
+    letter-spacing: normal;
+}
+
+.anchor {
+    color: #78aef0;
+    font-size: 20px;
+    line-height: 32px;
+    text-decoration: none;
+}
+
+.second-content {
+    padding-left: 357px;
+    
+}
+
+.second-content p {
+    color: white;
+    font-size: 20px;
+    line-height: 32px;
+    font-weight: 400;
+    letter-spacing: normal;
+}
+
+.paypal-qr-code {
+    margin-top: -40px;
+}
+
+.input {
+    margin-top: -140px;
+    margin-left: 200px;
+}
+
+.set-link {
+    margin-left: 200px;
+    margin-top: 10px;
+}
+
+.background-top img {
+    margin-left: 500px;
+    margin-top: -115px;
+}
+
+.my-paragraph {
+    margin-top: -170px;
+}
+
+.short-content {
+   margin: 50px auto;
+}
+
+.short-content p {
+    font-size: 20px;
+    margin-bottom: -2px;
+}
+
+.bs-account {
+    font-size: 20px;
+    line-height: 25.6px;
+    font-weight: 400;
+    letter-spacing: normal;
+    margin-top: -5px;
+}
+
+.sec2 img {
+    font-size: 20px;
+    line-height: 32px;
+}
+
+.main-contentic {
+    display: flex;
+}
+
+.short-content2 p {
+    font-size: 48px;
+    line-height: 56px;
+    font-weight: bold;
+    letter-spacing: normal;
+    margin-top: 103px;
+    display: block;
+}
+
+.sec2 img {
+    margin-left: 240px;
+}
+
+.short-content3 p {
+    margin-left: 10px;
+}
